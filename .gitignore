@@ -1,0 +1,33 @@
+# Java compilation
+*.class
+*.jar
+*.war
+*.ear
+bin/
+build/
+out/
+target/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Logs and temporary files
+*.log
+*.tmp
+hs_err_pid*
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Generated exports (keep preview.png tracked)
+sonic.png
+sonic-ascii.png
+sonic-dots.png
+sonic-sand.png
